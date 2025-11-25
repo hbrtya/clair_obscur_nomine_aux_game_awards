@@ -1,0 +1,52 @@
+body {
+	color: white;
+	background-image: url(awards.png);
+}
+p {
+	font-family: "Montserrat", sans-serif;
+	font-size: 18px;
+}
+h2 {font-family: "Cinzel", serif;
+}
+
+h1 {
+font-family: "Cinzel", serif;	
+}
+
+h1 {
+	font-size: 40px;
+	text-align: center;
+}
+
+h5 {
+	font-family: "Montserrat", sans-serif;
+	font-size: 12px;
+	line-height: 1.5;
+
+}
+
+.couleurtexte{
+	color: #f7b267;
+}
+
+.card {
+	display: flex;
+	justify-content: space-around;
+}
+
+#text {
+	margin: 20px;
+}
+
+#photo {
+	margin: 40px;
+}
+
+h6 {
+	margin: 3px;
+	font-family: "Montserrat", sans-serif;
+}
+
+a {
+	color: white;
+}
